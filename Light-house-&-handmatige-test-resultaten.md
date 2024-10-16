@@ -5,7 +5,7 @@ Ik heb gekozen om mijn sportschool genaamd healthcentrumamersfoort te gebruiken 
 
 **image elements do not have [alt] attributes:** betekend dat er geen benaming aan foto's is gegeven waardoor als een blind iemand naar de website luistert deze foto's niet met de juiste benaming worden benoemd. Dit kan je simpelweg oplossen door een alt toe te voegen aan de image
 
-**links do not have a discernible name:** deze kon ik niet echt goed vinden wat er bedoeld word.
+**links do not have a discernible name:** Dit houd in dat links geen eigen benaming hebben waardoor screen readers dit niet goed kunnen lezen.
 
 **background and foreground colors do not have sufficient contrast ratio:** hiermee word bedoeld dat de kleuren niet goed met elkaar in contrast zijn waardoor sommige mensen moeite hebben om dit te kunnen lezen. Dit kan je oplossen door andere kleuren te gebruiken die gebruiksvriendelijker zijn tegenover elkaar.
 
