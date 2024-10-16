@@ -1,7 +1,7 @@
 Ik heb gekozen om mijn sportschool genaamd healthcentrumamersfoort te gebruiken als voorbeeld, zoals je kan zien is de score op accessibility niet heel geweldig hoog. Het valt mij ook gelijk op dat er error's inzitten.
 ![image](https://github.com/user-attachments/assets/c59da7e4-1a74-4e9f-b7f5-b75475fbdbc4)
 
-**Buttons do not have an accessible name:** betekend dat de naam van de button niet juist is, hier geld dat dat de button niet goed werkt voor op de screen readers. Dit kan je oplossen door simpelweg de juiste benaming te geven.
+**Buttons do not have an accessible name:** betekend dat de naam van de button niet juist is, hierdoor werkt de button niet goed met screen readers. Dit kan je oplossen door simpelweg de juiste benaming te geven zoals een class of id eraan voegen.
 
 **image elements do not have [alt] attributes:** betekend dat er geen benaming aan foto's is gegeven waardoor als een blind iemand naar de website luistert deze foto's niet met de juiste benaming worden benoemd. Dit kan je simpelweg oplossen door een alt toe te voegen aan de image
 
