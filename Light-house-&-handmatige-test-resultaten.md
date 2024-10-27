@@ -18,6 +18,6 @@ Ik heb gekozen om mijn sportschool genaamd healthcentrumamersfoort te gebruiken 
 
 **Interactive elements test:** de website maakt redelijk prima gebruik van hovers etc, voor mij is het op eerste oog gelijk duidelijk wat wel en niet een link of button is.
 
-**headings & landmarks test:** deze kon ik niet omdat mijn voiceover menu balk niet tevoorschijn wilt komen. Ik heb de oplossing geprobeerd te vinden of een andere manier maar dat is mijn niet gelukt
+**headings & landmarks test:** de website heeft slecht gebruikt gemaakt van headings, zo kan ik alleen de H2 vinden. Er is wel redelijk goed gebruik gemaakt van landmarks, zo is er een header en een footer met een nav erin en zijn er verschillende div classes.
 
 
